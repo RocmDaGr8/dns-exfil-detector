@@ -135,3 +135,4 @@
 - [2026-11-27] (Friday) Tested against sample base64-encoded DNS queries from SANS ISC dataset
 - [2026-11-27] (Friday) Tested against sample base64-encoded DNS queries from SANS ISC dataset
 - [2026-11-30] (Monday) Refactored label analysis loop for clarity
+- [2026-12-02] (Wednesday) Cross-checked hex pattern regex against known C2 DNS IOCs
