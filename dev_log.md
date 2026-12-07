@@ -139,3 +139,4 @@
 - [2026-12-03] (Thursday) Profiled memory usage during long captures — stable, no leaks
 - [2026-12-04] (Friday) Reviewed Scapy DNS layer parsing docs for DNSQR edge cases
 - [2026-12-04] (Friday) Reviewed Scapy DNS layer parsing docs for DNSQR edge cases
+- [2026-12-07] (Monday) Tested against sample base64-encoded DNS queries from SANS ISC dataset
