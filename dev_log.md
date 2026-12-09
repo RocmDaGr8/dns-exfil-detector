@@ -140,3 +140,4 @@
 - [2026-12-04] (Friday) Reviewed Scapy DNS layer parsing docs for DNSQR edge cases
 - [2026-12-04] (Friday) Reviewed Scapy DNS layer parsing docs for DNSQR edge cases
 - [2026-12-07] (Monday) Tested against sample base64-encoded DNS queries from SANS ISC dataset
+- [2026-12-09] (Wednesday) Ran detector against local network — confirmed no false positives on normal traffic
