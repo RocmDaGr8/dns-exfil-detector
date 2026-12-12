@@ -143,3 +143,4 @@
 - [2026-12-09] (Wednesday) Ran detector against local network — confirmed no false positives on normal traffic
 - [2026-12-10] (Thursday) Refactored label analysis loop for clarity
 - [2026-12-11] (Friday) Added edge case handling for empty subdomain labels
+- [2026-12-12] (Saturday) Cross-checked hex pattern regex against known C2 DNS IOCs
