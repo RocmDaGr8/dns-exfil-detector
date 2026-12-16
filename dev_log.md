@@ -146,3 +146,4 @@
 - [2026-12-12] (Saturday) Cross-checked hex pattern regex against known C2 DNS IOCs
 - [2026-12-15] (Tuesday) Tested pcap replay mode against Wireshark capture of DNS tunnel traffic
 - [2026-12-16] (Wednesday) Reviewed entropy threshold tuning — 3.5 bits/char holding up well against test pcaps
+- [2026-12-16] (Wednesday) Reviewed entropy threshold tuning — 3.5 bits/char holding up well against test pcaps
