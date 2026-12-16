@@ -145,3 +145,4 @@
 - [2026-12-11] (Friday) Added edge case handling for empty subdomain labels
 - [2026-12-12] (Saturday) Cross-checked hex pattern regex against known C2 DNS IOCs
 - [2026-12-15] (Tuesday) Tested pcap replay mode against Wireshark capture of DNS tunnel traffic
+- [2026-12-16] (Wednesday) Reviewed entropy threshold tuning — 3.5 bits/char holding up well against test pcaps
