@@ -147,3 +147,4 @@
 - [2026-12-15] (Tuesday) Tested pcap replay mode against Wireshark capture of DNS tunnel traffic
 - [2026-12-16] (Wednesday) Reviewed entropy threshold tuning — 3.5 bits/char holding up well against test pcaps
 - [2026-12-16] (Wednesday) Reviewed entropy threshold tuning — 3.5 bits/char holding up well against test pcaps
+- [2026-12-17] (Thursday) Tested against sample base64-encoded DNS queries from SANS ISC dataset
