@@ -149,3 +149,4 @@
 - [2026-12-16] (Wednesday) Reviewed entropy threshold tuning — 3.5 bits/char holding up well against test pcaps
 - [2026-12-17] (Thursday) Tested against sample base64-encoded DNS queries from SANS ISC dataset
 - [2026-12-18] (Friday) Verified beaconing window logic with simulated 10-query burst
+- [2026-12-21] (Monday) Added edge case handling for empty subdomain labels
