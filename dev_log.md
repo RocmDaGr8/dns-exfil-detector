@@ -153,3 +153,4 @@
 - [2026-12-22] (Tuesday) Cross-checked hex pattern regex against known C2 DNS IOCs
 - [2026-12-23] (Wednesday) Profiled memory usage during long captures — stable, no leaks
 - [2026-12-24] (Thursday) Reviewed Scapy DNS layer parsing docs for DNSQR edge cases
+- [2026-12-25] (Friday) Tested pcap replay mode against Wireshark capture of DNS tunnel traffic
