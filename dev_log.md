@@ -154,3 +154,4 @@
 - [2026-12-23] (Wednesday) Profiled memory usage during long captures — stable, no leaks
 - [2026-12-24] (Thursday) Reviewed Scapy DNS layer parsing docs for DNSQR edge cases
 - [2026-12-25] (Friday) Tested pcap replay mode against Wireshark capture of DNS tunnel traffic
+- [2026-12-28] (Monday) Verified beaconing window logic with simulated 10-query burst
