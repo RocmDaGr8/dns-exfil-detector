@@ -155,3 +155,4 @@
 - [2026-12-24] (Thursday) Reviewed Scapy DNS layer parsing docs for DNSQR edge cases
 - [2026-12-25] (Friday) Tested pcap replay mode against Wireshark capture of DNS tunnel traffic
 - [2026-12-28] (Monday) Verified beaconing window logic with simulated 10-query burst
+- [2026-12-29] (Tuesday) Ran detector against local network — confirmed no false positives on normal traffic
