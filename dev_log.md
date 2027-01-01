@@ -158,3 +158,4 @@
 - [2026-12-29] (Tuesday) Ran detector against local network — confirmed no false positives on normal traffic
 - [2026-12-30] (Wednesday) Refactored label analysis loop for clarity
 - [2026-12-31] (Thursday) Added edge case handling for empty subdomain labels
+- [2027-01-01] (Friday) Tested against sample base64-encoded DNS queries from SANS ISC dataset
